@@ -183,7 +183,7 @@ document.addEventListener("DOMContentLoaded", function() {
     const fireworks = [];
     const particles = [];
     const colors = [
-        '#FFD700', '#FF4500', '#FF1493', '#00FFFF', 
+        '#FFD700', '#FF4500', '#FF1493', '#00FFFF',
         '#FFA500', '#FFFFFF', '#FF6347', '#ADFF2F', '#FF00FF'
     ];
 
@@ -350,7 +350,7 @@ document.addEventListener("DOMContentLoaded", function() {
         const rect = wrapper.getBoundingClientRect();
         const clickX = e.clientX - rect.left;
         const clickY = e.clientY - rect.top;
-        
+
         fireworks.push(new Firework(clickX, ch, clickX, clickY));
         fireworks.push(new Firework(clickX - 40, ch, clickX - 60, clickY + 20));
         fireworks.push(new Firework(clickX + 40, ch, clickX + 60, clickY + 20));
